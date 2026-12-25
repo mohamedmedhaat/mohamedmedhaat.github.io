@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohamed Medhat: runs online shops, builds the tools behind them</title>
+<meta name="description" content="Engineer in Egypt who runs cash-on-delivery shops and builds the tools behind them. Three open tools and a live page with five faults to find.">
+<meta property="og:title" content="Open the box before you pay">
+<meta property="og:description" content="Mohamed Medhat runs online shops and builds the tools behind them. Inspect the work first.">
+<meta property="og:image" content="https://mohamedmedhaat.github.io/cover.png">
+<meta property="og:url" content="https://mohamedmedhaat.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b98b57">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b98b57'/><path d='M5 7h3v18H5zM10 7h2v18h-2zM14 7h4v18h-4zM20 7h2v18h-2zM24 7h3v18h-3z' fill='%2314110e'/></svg>">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="label">
+  <section class="box from"><h2>From</h2><p class="big">Mohamed Medhat</p><p>Giza, Egypt</p></section>
+  <section class="box to"><h2>To</h2><p class="big" id="to">Your team</p><p>Anywhere, in Arabic or English</p></section>
+  <section class="box collect"><h2>To collect</h2><p class="big">EGP 0.00</p><p>until you have looked inside</p></section>
+
+  <section class="box head">
+    <h1>Open the box before you&nbsp;pay.</h1>
+    <p class="lead">At an Egyptian door, the buyer opens the parcel, checks it, and only then pays the courier. I run online shops that sell this way, and I build the tools behind them. Same deal for you: inspect first.</p>
+  </section>
+
+  <section class="box inspect" aria-labelledby="ins">
+    <div class="say">
+      <h2 id="ins">Inspect this shop page</h2>
+      <p>It has five faults. A screenshot will not show them. Tap around and your finger will notice.</p>
+      <div class="keys"><button id="auto" class="key">Find them for me</button><button id="fix" class="key plain" aria-pressed="false">Repair the page</button></div>
+      <p class="count"><b id="n">0</b> of 5 found</p>
+      <ol id="log" aria-live="polite"><li class="none">Nothing yet. Start with the photo.</li></ol>
+      <p id="end" hidden><span class="stamp">Inspected</span> feel-test finds four of the five here by itself. The fifth sits on “Add to bag”, and it never presses a buy button. <a href="https://github.com/mohamedmedhaat/feel-test">Get the tool</a> and try it on <a href="?shop">this shop page</a>.</p>
+    </div>
+    <div class="phone" id="phone">
+      <div class="page" id="page">
+        <div class="strip" id="strip" hidden>Free delivery this week</div>
+        <div class="bar"><span class="shop">kubaya</span><button id="heart" aria-label="Save this glass" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 20.5S3.5 15.4 3.5 9.2C3.5 6.3 5.7 4.3 8.2 4.3c1.7 0 3 .9 3.8 2.2.8-1.3 2.1-2.2 3.8-2.2 2.5 0 4.7 2 4.7 4.9 0 6.2-8.5 11.3-8.5 11.3z"/></svg></button><span class="bag" aria-live="polite">Bag <b id="bag">0</b></span></div>
+        <button class="photo" id="photo" aria-label="Next photo" data-tea="black">
+          <svg viewBox="0 0 220 240" aria-hidden="true"><defs>
+            <linearGradient id="tea" x1="0" x2="1"><stop offset="0" class="t2"/><stop offset=".28" class="t1"/><stop offset=".72" class="t1"/><stop offset="1" class="t2"/></linearGradient>
+            <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".14" stop-color="#fff" stop-opacity=".1"/><stop offset=".84" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".55"/></linearGradient>
+            <filter id="s" x="-40%" width="180%" y="-200%" height="500%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+            <ellipse cx="118" cy="222" rx="64" ry="8" fill="#3b2412" opacity=".34" filter="url(#s)"/>
+            <path d="M60 62h100l-9 146q-1 8-9 8H78q-8 0-9-8z" fill="url(#tea)"/>
+            <ellipse cx="110" cy="62" rx="50" ry="8.5" class="top"/>
+            <path d="M69.4 200h81.2l-.6 9q-.8 11-11 11H81q-10-.2-11-11z" fill="#fff" opacity=".5"/>
+            <g stroke="#fff" stroke-width="3" opacity=".2" stroke-linecap="round"><path d="M80 128l4 74M95 128l2 74M110 128v74M125 128l-2 74M140 128l-4 74"/></g>
+            <path d="M56 26h108l-12.5 186q-1 10-11 10H79.5q-10 0-11-10z" fill="url(#gl)" stroke="#fff" stroke-opacity=".8" stroke-width="1.5"/>
+            <ellipse cx="110" cy="26" rx="54" ry="9" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="2"/>
+            <path d="M71 44l7 128" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".55"/></svg>
+          <span class="dots"><i></i><i></i><i></i></span></button>
+        <div class="info"><p class="name">Fluted tea glass</p><p class="price">EGP <b id="price">45</b></p></div>
+        <div class="opts" role="group" aria-label="How many"><button data-q="1" data-p="45" aria-pressed="true">One</button><button data-q="6" data-p="240" aria-pressed="false">Set of 6</button><button data-q="12" data-p="450" aria-pressed="false" id="dead">Set of 12</button></div>
+        <button class="more" id="more" aria-expanded="false">Delivery and returns<i></i></button>
+        <p class="body" id="body" hidden>Two days in Cairo. Open the box at the door. If a glass is chipped, hand it back.</p>
+        <button class="add" id="add">Add to bag</button>
+      </div>
+      <span class="sticker" aria-hidden="true">5 faults<br>inside</span>
+      <span class="finger" id="finger" hidden></span>
+    </div>
+  </section>
+
+  <section class="box contents" aria-labelledby="con">
+    <h2 id="con">Contents: three tools you can run today</h2>
+    <article><h3><a href="https://github.com/mohamedmedhaat/feel-test">feel-test</a></h3>
+      <p>Finds why people leave a page that is not broken: dead taps, slow buttons, jumps, freezes and flashes, on a live page at phone size.</p>
+      <p class="proof">Finds all 8 faults planted in its test page and raises no alarm on the clean one.</p>
+      <p class="limit"><b>Limit</b> It measures time, so a busy computer can add a false freeze. Run it twice.</p></article>
+    <article><h3><a href="https://github.com/mohamedmedhaat/cc-why">cc-why</a></h3>
+      <p>Shows what used up your Claude Code limit, cause by cause, from records already on your computer. Nothing leaves it.</p>
+      <div class="proof"><span class="split" role="img" aria-label="Example: 43 percent saving the chat, 39 percent re-reading it, 18 percent everything else"><i style="flex:43"><b>43%</b> saving</i><i style="flex:39"><b>39%</b> re-reading</i><i style="flex:18"><b>18%</b> the rest</i></span>Its split of a made-up example chat.</div>
+      <p class="limit"><b>Limit</b> The split is an estimate, and it needs new prices when they change.</p></article>
+    <article><h3><a href="https://github.com/mohamedmedhaat/gh-deepfind">gh-deepfind</a></h3>
+      <p>Finds good GitHub projects before they have stars. It searches four ways, then lets a model you choose open and score each one.</p>
+      <p class="proof">Popular, newest, inside curated lists, and inside the files themselves.</p>
+      <p class="limit"><b>Limit</b> A score is a lead. You still read the code.</p></article>
+  </section>
+
+  <section class="box who"><h2>Packed by</h2>
+    <p class="big">An electronics engineer who ended up running shops</p>
+    <ul>
+      <li>Runs the daily work of a multi-brand shop business with partners, on Shopify, Amazon.eg and Noon, including cash on delivery.</li>
+      <li>Built its operations system: orders, stock, couriers, cash collection and payout checks.</li>
+      <li>Sells a profit tracker for online sellers, with fee models for 64 countries and over 35,000 formulas under automated test.</li>
+      <li>Led a solar cleaning robot at Nile University, with LiDAR and sensor fusion.</li>
+    </ul></section>
+  <section class="box how"><h2>Handling</h2>
+    <p>I build with AI agents, and I say so. My part is choosing what to build, deciding what counts as proof, and breaking every check once on purpose to see that it can fail.</p></section>
+  <section class="box sign"><h2>Accept delivery</h2>
+    <p class="big">Need someone who can run the shop and build the tool?</p>
+    <p class="links"><a class="key" href="https://www.linkedin.com/in/mohamedmedhaat">Message me on LinkedIn</a> <a href="https://github.com/mohamedmedhaat">All my code</a></p></section>
+  <section class="box code"><svg id="barcode" role="img" aria-label="Barcode that reads linkedin.com/in/mohamedmedhaat" preserveAspectRatio="none"></svg><p>linkedin.com/in/mohamedmedhaat</p></section>
+</main>
+<script src="page.js"></script>
+</body>
+</html>
